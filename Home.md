@@ -1,3 +1,4 @@
 # Pequeño tutorial sobre TensorFlow
 
+* [Qué es y cómo funciona](https://github.com/tommorales/tensorFlow/wiki/Qu%C3%A9-es-y-c%C3%B3mo-funciona-TensorFlow)
 * [Tipo de variables](https://github.com/tommorales/tensorFlow/wiki/Tipo-de-variables)
