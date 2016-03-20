@@ -11,4 +11,7 @@ tf.placeholder("float", [None,4])
 Tensor 2D de números de coma flotante, con una forma [None, 4], donde *None* significa que la dimensión puede ser de cualquier longitud.
 
 
+### Variable 
+Se define como: **tf.Variable(<initial-value>, name=<optional-name>)**
 
+Una **variable** es un tensor modificable que reside en el gráfico de operaciones que construye TensorFlow. Se puede utilizar e incluso modificar durante la ejecución de las operaciones del grafo. 
