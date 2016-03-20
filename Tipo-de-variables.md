@@ -1,0 +1,1 @@
+ TensorFlow acepta los siguientes tipo de variables:
